@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeInteriors ERP | Business Management</title>
+
+    <!-- Fonts: Outfit for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h2>Luxe<span class="highlight">ERP</span></h2>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-tab="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="projects">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Projects</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="quotations">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <span>Quotations</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="finance">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Finance</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="team">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Team</span>
+                </a>
+                <a href="#" class="nav-item" data-tab="catalog">
+                    <i class="fa-solid fa-swatchbook"></i>
+                    <span>Catalog</span>
+                </a>
+            </nav>
+
+            <div class="user-profile">
+                <img src="https://ui-avatars.com/api/?name=Admin+User&background=6366f1&color=fff" alt="User">
+                <div class="user-info">
+                    <h4>Admin User</h4>
+                    <p>Principal Architect</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-bar">
+                <div class="page-title">
+                    <h1 id="page-header">Dashboard</h1>
+                    <p id="current-date">October 24, 2025</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" placeholder="Search projects, clients...">
+                    </div>
+                    <button class="icon-btn"><i class="fa-solid fa-bell"></i><span class="badge">3</span></button>
+                    <button class="btn-primary"><i class="fa-solid fa-plus"></i> New Project</button>
+                </div>
+            </header>
+
+            <!-- Views Container -->
+            <div id="view-container">
+
+                <!-- DASHBOARD VIEW -->
+                <div class="view active-view" id="dashboard-view">
+                    <!-- Stats Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon income"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                            <div class="stat-info">
+                                <p>Total Turnover</p>
+                                <h3>₹ 45,20,000</h3>
+                                <span class="trend positive">+12% this month</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon pending"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                            <div class="stat-info">
+                                <p>Outstanding</p>
+                                <h3>₹ 8,50,000</h3>
+                                <span class="trend neutral">5 Clients Pending</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon expense"><i class="fa-solid fa-money-bill-transfer"></i></div>
+                            <div class="stat-info">
+                                <p>Expenses</p>
+                                <h3>₹ 12,40,000</h3>
+                                <span class="trend negative">+5% vs last month</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon profit"><i class="fa-solid fa-coins"></i></div>
+                            <div class="stat-info">
+                                <p>Net Profit</p>
+                                <h3>₹ 32,80,000</h3>
+                                <span class="trend positive">High Margin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Layout: 2 Columns -->
+                    <div class="dashboard-split">
+
+                        <!-- Project Performance Section -->
+                        <section class="panel project-performance">
+                            <div class="panel-header">
+                                <h3>Active Projects Performance</h3>
+                                <a href="#" class="view-all">View All</a>
+                            </div>
+                            <div class="project-list">
+                                <!-- Project Item -->
+                                <div class="project-item">
+                                    <div class="project-info">
+                                        <h4>Villa Sharma - Living Room</h4>
+                                        <p>Client: Mr. Sharma • Due: Nov 15</p>
+                                    </div>
+                                    <div class="project-status">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 75%;"></div>
+                                        </div>
+                                        <span class="status-tag working">In Progress (75%)</span>
+                                    </div>
+                                    <div class="project-financial">
+                                        <span class="amount">₹ 1.2L / 5.5L</span>
+                                        <span class="label">Balance Due</span>
+                                    </div>
+                                </div>
+
+                                <!-- Project Item -->
+                                <div class="project-item">
+                                    <div class="project-info">
+                                        <h4>TechPark Office - 3rd Floor</h4>
+                                        <p>Client: InnoSoft • Due: Dec 01</p>
+                                    </div>
+                                    <div class="project-status">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 30%;"></div>
+                                        </div>
+                                        <span class="status-tag starting">Material Selection (30%)</span>
+                                    </div>
+                                    <div class="project-financial">
+                                        <span class="amount">₹ 8.5L / 12L</span>
+                                        <span class="label">Balance Due</span>
+                                    </div>
+                                </div>
+
+                                <!-- Project Item -->
+                                <div class="project-item">
+                                    <div class="project-info">
+                                        <h4>Penthouse Renovation</h4>
+                                        <p>Client: Mrs. Kapoor • Due: Oct 30</p>
+                                    </div>
+                                    <div class="project-status">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 90%;"></div>
+                                        </div>
+                                        <span class="status-tag finishing">Finishing (90%)</span>
+                                    </div>
+                                    <div class="project-financial">
+                                        <span class="amount">₹ 0.5L / 8.0L</span>
+                                        <span class="label">Balance Due</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Quick To-Do / Notifications -->
+                        <section class="panel quick-tasks">
+                            <div class="panel-header">
+                                <h3>Priority Tasks</h3>
+                                <button class="icon-btn-sm"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                            <ul class="task-list">
+                                <li class="task-item high-priority">
+                                    <input type="checkbox" id="t1">
+                                    <label for="t1">Create Quotation for Roy Residence</label>
+                                    <span class="tag">High</span>
+                                </li>
+                                <li class="task-item medium-priority">
+                                    <input type="checkbox" id="t2">
+                                    <label for="t2">Confirm electrician for TechPark site</label>
+                                    <span class="tag">Med</span>
+                                </li>
+                                <li class="task-item">
+                                    <input type="checkbox" id="t3">
+                                    <label for="t3">Order ply & laminates - Vendor A</label>
+                                    <span class="tag">Low</span>
+                                </li>
+                                <li class="task-item high-priority">
+                                    <input type="checkbox" id="t4">
+                                    <label for="t4">Follow up on payment - Mr. Sharma</label>
+                                    <span class="tag">High</span>
+                                </li>
+                            </ul>
+                        </section>
+
+                    </div>
+                </div>
+
+                <!-- PROJECTS VIEW -->
+                <div class="view" id="projects-view">
+                    <div class="section-header-actions">
+                        <div class="filter-tabs">
+                            <button class="filter-btn active">All</button>
+                            <button class="filter-btn">Ongoing</button>
+                            <button class="filter-btn">Completed</button>
+                        </div>
+                        <button class="btn-primary"><i class="fa-solid fa-plus"></i> Add Project</button>
+                    </div>
+
+                    <div class="projects-grid">
+                        <!-- Card 1 -->
+                        <div class="project-card">
+                            <div class="card-header">
+                                <div class="client-avatar">RK</div>
+                                <div class="card-title">
+                                    <h4>Roy Kitchen Remodel</h4>
+                                    <p>Bangalore • Started 2 weeks ago</p>
+                                </div>
+                                <i class="fa-solid fa-ellipsis-vertical action-icon"></i>
+                            </div>
+                            <div class="card-body">
+                                <div class="info-row">
+                                    <span><i class="fa-regular fa-calendar"></i> Due Oct 30</span>
+                                    <span class="status-badge warning">In Progress</span>
+                                </div>
+                                <div class="progress-section">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 45%;"></div>
+                                    </div>
+                                    <span class="progress-text">45% Complete</span>
+                                </div>
+                                <div class="team-avatars">
+                                    <img src="https://ui-avatars.com/api/?name=Alex&background=random" alt="A">
+                                    <img src="https://ui-avatars.com/api/?name=Sam&background=random" alt="S">
+                                    <div class="more-count">+2</div>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn-outline">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="project-card">
+                            <div class="card-header">
+                                <div class="client-avatar blue">TS</div>
+                                <div class="card-title">
+                                    <h4>TechStart Office 3B</h4>
+                                    <p>Indiranagar • Started yesterday</p>
+                                </div>
+                                <i class="fa-solid fa-ellipsis-vertical action-icon"></i>
+                            </div>
+                            <div class="card-body">
+                                <div class="info-row">
+                                    <span><i class="fa-regular fa-calendar"></i> Due Nov 15</span>
+                                    <span class="status-badge info">Planning</span>
+                                </div>
+                                <div class="progress-section">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 10%;"></div>
+                                    </div>
+                                    <span class="progress-text">10% Complete</span>
+                                </div>
+                                <div class="team-avatars">
+                                    <img src="https://ui-avatars.com/api/?name=John&background=random" alt="J">
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn-outline">View Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="project-card">
+                            <div class="card-header">
+                                <div class="client-avatar green">VP</div>
+                                <div class="card-title">
+                                    <h4>Villa Patio Design</h4>
+                                    <p>Whitefield • Finished</p>
+                                </div>
+                                <i class="fa-solid fa-ellipsis-vertical action-icon"></i>
+                            </div>
+                            <div class="card-body">
+                                <div class="info-row">
+                                    <span><i class="fa-regular fa-calendar"></i> Due Sep 20</span>
+                                    <span class="status-badge success">Completed</span>
+                                </div>
+                                <div class="progress-section">
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 100%;"></div>
+                                    </div>
+                                    <span class="progress-text">100% Complete</span>
+                                </div>
+                                <div class="team-avatars">
+                                    <img src="https://ui-avatars.com/api/?name=Mike&background=random" alt="M">
+                                    <img src="https://ui-avatars.com/api/?name=Lisa&background=random" alt="L">
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn-outline">Report</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QUOTATIONS VIEW -->
+                <div class="view" id="quotations-view">
+                    <!-- List Mode -->
+                    <div id="quotes-list-container">
+                        <div class="section-header-actions">
+                            <h3>Recent Quotations</h3>
+                            <button class="btn-primary" id="btn-new-quote"><i class="fa-solid fa-plus"></i> New
+                                Quotation</button>
+                        </div>
+
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Client</th>
+                                        <th>Project</th>
+                                        <th>Date</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#Q-2024-001</td>
+                                        <td>Mr. Rajesh Kumar</td>
+                                        <td>Living Room Reno</td>
+                                        <td>Oct 20, 2025</td>
+                                        <td>₹ 4,50,000</td>
+                                        <td><span class="status-pill sent">Sent</span></td>
+                                        <td><i class="fa-solid fa-eye action-btn"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#Q-2024-002</td>
+                                        <td>TechStart Inc</td>
+                                        <td>Office Cabin</td>
+                                        <td>Oct 18, 2025</td>
+                                        <td>₹ 1,20,000</td>
+                                        <td><span class="status-pill approved">Approved</span></td>
+                                        <td><i class="fa-solid fa-download action-btn"></i></td>
+                                    </tr>
+                                    <tr>
+                                        <td>#Q-2024-003</td>
+                                        <td>Mrs. Geeta</td>
+                                        <td>Master Bedroom</td>
+                                        <td>Oct 15, 2025</td>
+                                        <td>₹ 3,80,000</td>
+                                        <td><span class="status-pill draft">Draft</span></td>
+                                        <td><i class="fa-solid fa-pen action-btn"></i></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Builder Mode (Hidden by default) -->
+                    <div id="quote-builder-container" class="hidden">
+                        <div class="builder-header">
+                            <button class="btn-text" id="btn-back-quotes"><i class="fa-solid fa-arrow-left"></i>
+                                Back</button>
+                            <h2>New Quotation</h2>
+                        </div>
+
+                        <div class="builder-layout">
+                            <!-- Left: Form -->
+                            <div class="builder-form panel">
+                                <h4>Client Details</h4>
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <label>Client Name</label>
+                                        <input type="text" placeholder="Enter name">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Project Name</label>
+                                        <input type="text" placeholder="e.g. Kitchen Renovation">
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Date</label>
+                                        <input type="date">
+                                    </div>
+                                </div>
+
+                                <h4 class="mt-4">Line Items</h4>
+                                <table class="builder-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Item</th>
+                                            <th>Rate</th>
+                                            <th>Qty</th>
+                                            <th>Total</th>
+                                            <th></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="line-items-body">
+                                        <tr>
+                                            <td><input type="text" value="Plywood 18mm (Greenply)" class="input-bare">
+                                            </td>
+                                            <td><input type="number" value="120" class="input-bare rate"></td>
+                                            <td><input type="number" value="50" class="input-bare qty"></td>
+                                            <td class="row-total">6000</td>
+                                            <td><i class="fa-solid fa-times text-danger"></i></td>
+                                        </tr>
+                                        <tr>
+                                            <td><input type="text" value="Laminate Sheet (Matte)" class="input-bare">
+                                            </td>
+                                            <td><input type="number" value="1500" class="input-bare rate"></td>
+                                            <td><input type="number" value="10" class="input-bare qty"></td>
+                                            <td class="row-total">15000</td>
+                                            <td><i class="fa-solid fa-times text-danger"></i></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <button class="btn-secondary-sm mt-2"><i class="fa-solid fa-plus"></i> Add Item</button>
+                            </div>
+
+                            <!-- Right: Summary -->
+                            <div class="builder-summary panel">
+                                <h4>Summary</h4>
+                                <div class="summary-row">
+                                    <span>Subtotal</span>
+                                    <span id="summary-subtotal">₹ 21,000</span>
+                                </div>
+                                <div class="summary-row">
+                                    <span>GST (18%)</span>
+                                    <span id="summary-gst">₹ 3,780</span>
+                                </div>
+                                <div class="summary-row total">
+                                    <span>Total</span>
+                                    <span id="summary-total">₹ 24,780</span>
+                                </div>
+                                <div class="summary-actions">
+                                    <button class="btn-primary full-width">Save Quotation</button>
+                                    <button class="btn-outline full-width">Preview PDF</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view" id="finance-view">
+                    <div class="empty-state">
+                        <i class="fa-solid fa-wallet"></i>
+                        <h3>Financial Module</h3>
+                        <p>Income, Expense tracking and Supplier Ledgers.</p>
+                    </div>
+                </div>
+
+                <div class="view" id="team-view">
+                    <div class="empty-state">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>Team Management</h3>
+                        <p>Labor tracking and task assignment.</p>
+                    </div>
+                </div>
+
+                <div class="view" id="catalog-view">
+                    <div class="empty-state">
+                        <i class="fa-solid fa-swatchbook"></i>
+                        <h3>Product Catalog</h3>
+                        <p>Master list of items and rates.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
